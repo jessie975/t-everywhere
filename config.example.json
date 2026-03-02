@@ -1,0 +1,23 @@
+{
+  "languages": {
+    "primary": "zh-CHS",
+    "secondary": "en"
+  },
+  "shortcut": {
+    "darwin": "Command+Shift+T",
+    "win32": "Ctrl+Shift+T",
+    "linux": "Ctrl+Shift+T"
+  },
+  "window": {
+    "width": 600,
+    "height": 80,
+    "positionY": 0.3
+  },
+  "translation": {
+    "provider": "youdao",
+    "youdao": {
+      "appKey": "YOUR_APP_KEY_HERE",
+      "appSecret": "YOUR_APP_SECRET_HERE"
+    }
+  }
+}

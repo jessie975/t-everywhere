@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T-Everywhere</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="input-wrapper">
+      <input
+        type="text"
+        id="inputBox"
+        class="input-box"
+        placeholder="输入文本进行翻译..."
+        autocomplete="off"
+        spellcheck="false"
+      />
+    </div>
+
+    <div id="resultContainer" class="result-container hidden">
+      <div class="result-content">
+        <div id="resultText" class="result-text"></div>
+        <button id="copyBtn" class="copy-btn" title="复制">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M5.5 4.5V2.5C5.5 1.94772 5.94772 1.5 6.5 1.5H13.5C14.0523 1.5 14.5 1.94772 14.5 2.5V9.5C14.5 10.0523 14.0523 10.5 13.5 10.5H11.5" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="1.5" y="5.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
