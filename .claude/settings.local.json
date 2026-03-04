@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init -y)",
+      "Bash(npm install --save-dev electron)",
+      "Bash(tree:*)",
+      "Bash(npm start)",
+      "Bash(npm install:*)",
+      "Bash(npm config set:*)",
+      "Bash(export:*)",
+      "Bash(pkill:*)",
+      "Bash(killall:*)",
+      "Bash(lsof:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(./node_modules/.bin/electron:*)",
+      "WebSearch",
+      "Bash(npm run:*)"
+    ]
+  }
+}

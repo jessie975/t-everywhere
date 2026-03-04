@@ -46,12 +46,27 @@ class YoudaoTranslator {
       });
 
       if (response.data.errorCode === '0') {
-        return {
+        const result = {
           success: true,
           translation: response.data.translation.join('\n'),
           sourceLang: response.data.l.split('2')[0],
           targetLang: response.data.l.split('2')[1]
         };
+
+        // 添加发音信息（如果有）
+        if (response.data.basic) {
+          if (response.data.basic.phonetic) {
+            result.phonetic = response.data.basic.phonetic;
+          }
+          if (response.data.basic['us-phonetic']) {
+            result.usPhonetic = response.data.basic['us-phonetic'];
+          }
+          if (response.data.basic['uk-phonetic']) {
+            result.ukPhonetic = response.data.basic['uk-phonetic'];
+          }
+        }
+
+        return result;
       } else {
         const errorMessages = {
           '101': 'APP ID 缺失',

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T-Everywhere 配置</title>
+  <link rel="stylesheet" href="config.css">
+</head>
+<body>
+  <div class="config-container">
+    <h1>T-Everywhere 配置</h1>
+
+    <div class="config-section">
+      <h2>语言配置</h2>
+
+      <form id="configForm">
+        <div class="language-selector-group">
+          <select id="primaryLang" required>
+            <option value="zh-CHS">中文简体</option>
+            <option value="zh-CHT">中文繁体</option>
+            <option value="en">英文</option>
+            <option value="ja">日文</option>
+            <option value="ko">韩文</option>
+            <option value="fr">法文</option>
+            <option value="de">德文</option>
+            <option value="es">西班牙文</option>
+            <option value="pt">葡萄牙文</option>
+            <option value="it">意大利文</option>
+            <option value="ru">俄文</option>
+            <option value="vi">越南文</option>
+            <option value="ar">阿拉伯文</option>
+            <option value="id">印尼文</option>
+          </select>
+          <span class="language-separator">⇄</span>
+          <select id="secondaryLang" required>
+            <option value="en">英文</option>
+            <option value="zh-CHS">中文简体</option>
+            <option value="zh-CHT">中文繁体</option>
+            <option value="ja">日文</option>
+            <option value="ko">韩文</option>
+            <option value="fr">法文</option>
+            <option value="de">德文</option>
+            <option value="es">西班牙文</option>
+            <option value="pt">葡萄牙文</option>
+            <option value="it">意大利文</option>
+            <option value="ru">俄文</option>
+            <option value="vi">越南文</option>
+            <option value="ar">阿拉伯文</option>
+            <option value="id">印尼文</option>
+          </select>
+        </div>
+      </form>
+    </div>
+
+    <div class="config-section">
+      <h2>有道翻译 API 配置</h2>
+
+      <div class="info-box">
+        <p>请前往 <a href="https://ai.youdao.com/" target="_blank">有道智云</a> 创建应用并获取 API 密钥</p>
+        <p class="steps">
+          1. 访问 <a href="https://ai.youdao.com/" target="_blank">https://ai.youdao.com/</a><br>
+          2. 注册/登录账号<br>
+          3. 进入"控制台" → "应用管理" → "创建应用"<br>
+          4. 选择"自然语言翻译服务"<br>
+          5. 创建应用后，获取"应用ID"和"应用密钥"
+        </p>
+      </div>
+
+      <form id="apiForm">
+      <form id="apiForm">
+        <div class="form-group">
+          <label for="appKey">应用 ID (App Key)</label>
+          <input
+            type="text"
+            id="appKey"
+            placeholder="请输入有道翻译应用 ID"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="appSecret">应用密钥 (App Secret)</label>
+          <input
+            type="password"
+            id="appSecret"
+            placeholder="请输入有道翻译应用密钥"
+            required
+          />
+        </div>
+
+        <div class="info-box" style="margin-top: 20px;">
+          <p style="font-size: 13px; color: #666;">
+            💡 提示：使用快捷键 <strong>Command+Shift+T</strong> 可以快速呼出翻译窗口
+          </p>
+        </div>
+
+        <div class="button-group">
+          <button type="submit" class="btn btn-primary">保存配置</button>
+          <button type="button" class="btn btn-secondary" id="cancelBtn">取消</button>
+        </div>
+      </form>
+
+      <div id="message" class="message"></div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+</body>
+</html>
